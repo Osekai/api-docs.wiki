@@ -1,1 +1,1 @@
-Welcome to the api-docs wiki!
+Welcome to the api-docs wiki! You can find each app on the sidebar.
